@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Stiles Accounting Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Stiles <span class="text-gold">Accounting</span></a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="contact.html" class="cta-button">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" style="padding-top: 180px;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;">
+
+                    <!-- Content Side -->
+                    <div class="fade-in">
+                        <span class="hero-subtitle">The Founder's Story</span>
+                        <h1 style="font-size: 3.5rem; margin-bottom: 40px; line-height: 1.1;">Experience You Can <span
+                                class="text-gold">Count On.</span></h1>
+
+                        <div style="font-size: 1.15rem; color: var(--text-secondary); space-y: 24px;">
+                            <p style="margin-bottom: 24px;">
+                                "After 10 years in the industry, I saw a critical gap. Too many businesses were being
+                                left behind—companies with 'messy' books, complex histories, or immediate crises that
+                                traditional firms simply didn't want to touch."
+                            </p>
+                            <p style="margin-bottom: 24px;">
+                                We founded Stiles Accounting to be different. We don't judge the past; we secure the
+                                future. Whether you are facing a sudden audit, years of backlog, or just fell behind, we
+                                step in with a non-judgmental, professional roadmap to recovery.
+                            </p>
+                            <p style="margin-bottom: 24px;">
+                                We are choosy with our clients because we act as true business mentors. When you work
+                                with us, you get the time, the guidance, and the expertise you deserve.
+                            </p>
+                        </div>
+
+                        <div style="margin-top: 50px;">
+                            <img src="images/signature_mock.png" onerror="this.style.display='none'" alt=""
+                                style="height: 60px; opacity: 0.8; filter: invert(1);">
+                            <!-- Fallback signature if image missing -->
+                            <p
+                                style="font-family: 'Outfit'; font-size: 1.5rem; font-style: italic; color: var(--text-gold); margin-top: 20px;">
+                                - The Stiles Team</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo Side -->
+                    <div class="fade-in delay-1" style="position: relative;">
+                        <div style="position: relative; z-index: 2;">
+                            <!-- Gold Border Frame effect -->
+                            <div
+                                style="position: absolute; top: -20px; right: -20px; width: 100%; height: 100%; border: 2px solid var(--accent-gold); z-index: -1;">
+                            </div>
+
+                            <!-- The Image -->
+                            <img src="images/founder.png" alt="Stiles Accounting Founder"
+                                style="width: 100%; border-radius: 2px; box-shadow: 0 40px 80px rgba(0,0,0,0.5);">
+                        </div>
+
+                        <!-- Decorative Quote Card -->
+                        <div
+                            style="position: absolute; bottom: -40px; left: -40px; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px); padding: 30px; border: 1px solid var(--glass-border); border-left: 4px solid var(--accent-gold); max-width: 300px; z-index: 3; box-shadow: var(--card-shadow);">
+                            <p style="font-size: 0.95rem; font-weight: 500; color: #fff;">"We handle the difficult cases
+                                other firms turn away."</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Banner -->
+        <section class="section bg-dark-alt" style="padding: 80px 0; text-align: center;">
+            <div class="container">
+                <p
+                    style="text-transform: uppercase; letter-spacing: 0.2em; color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 40px;">
+                    Trusted by businesses requiring</p>
+                <div style="display: flex; justify-content: center; gap: 60px; flex-wrap: wrap; opacity: 0.6;">
+                    <h3 style="color: #fff;">Forensic Analysis</h3>
+                    <h3 style="color: #fff;">Crisis Resolution</h3>
+                    <h3 style="color: #fff;">Strategic Growth</h3>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- Footer content same as main template -->
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>Stiles <span class="text-gold">Accounting</span></h2>
+                    <p>Building a legacy of financial clarity.</p>
+                </div>
+                <!-- Links... -->
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Stiles Accounting Services. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/ui.js"></script>
+</body>
+
+</html>
